@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-path-class:perl-path-class:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Carp)",
+      "perl(Cwd)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 7.32",
+      "perl(File::Copy)",
+      "perl(File::Path)",
+      "perl(File::Spec) >= 3.26",
+      "perl(File::Temp)",
+      "perl(File::stat)",
+      "perl(IO::Dir)",
+      "perl(IO::File)",
+      "perl(Perl::OSType)",
+      "perl(Scalar::Util)",
+      "perl(Test)",
+      "perl(Test::More) >= 0.88",
+      "perl(overload)",
+      "perl(parent)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(File::Copy)",
+      "perl(Perl::OSType)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Path-Class@0.37-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1d9e160551039501b628b69daf31f0aaac25e57d9046414284edf731d37dc9a6",
+  "metadata_format": 2,
+  "package_dir": "perl-Path-Class",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Path-Class.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Path-Class-0.37.tar.gz",
+        "gost12": "d1146723e522e4b265039459bf76fc1050e3fda4d8c6297435700d686f9ae77f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Path-Class-0.37.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/K/KW/KWILLIAMS/Path-Class-0.37.tar.gz",
+        "sha256": "654781948602386f2cb2e4473a739f17dc6953d92aabc2498a4ca2561bc248ce",
+        "size": 37473,
+        "token": "https://cpan.metacpan.org/authors/id/K/KW/KWILLIAMS/Path-Class-0.37.tar.gz",
+        "wanted": "Path-Class-0.37.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.37-1",
+    "gost12": "24605caa6eabd04a0293ee1b85cd52222ca209904eaefc2d3cee9927b642dc00",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Path-Class",
+    "preprocessed_sha256": "a9e683d7b688b143d20692b747919293f12a41e99014eef09b7e42e248d15a89",
+    "release": "1",
+    "sha256": "24144b50a5b54d1c087366fc27dd7ae971ef923a38da769ba9fed614e4e6e08e",
+    "summary": "Cross-platform path manipulation for Perl",
+    "url": "https://metacpan.org/release/Path-Class",
+    "version": "0.37"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

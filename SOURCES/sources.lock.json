@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Path-Class-0.37.tar.gz",
+      "gost12": "d1146723e522e4b265039459bf76fc1050e3fda4d8c6297435700d686f9ae77f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Path-Class-0.37.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/K/KW/KWILLIAMS/Path-Class-0.37.tar.gz",
+      "sha256": "654781948602386f2cb2e4473a739f17dc6953d92aabc2498a4ca2561bc248ce",
+      "size": 37473,
+      "token": "https://cpan.metacpan.org/authors/id/K/KW/KWILLIAMS/Path-Class-0.37.tar.gz",
+      "wanted": "Path-Class-0.37.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Path-Class",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.37-1",
+    "name": "perl-Path-Class",
+    "release": "1",
+    "version": "0.37"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Path-Class.spec",
+    "gost12": "24605caa6eabd04a0293ee1b85cd52222ca209904eaefc2d3cee9927b642dc00",
+    "preprocessed_sha256": "a9e683d7b688b143d20692b747919293f12a41e99014eef09b7e42e248d15a89",
+    "sha256": "24144b50a5b54d1c087366fc27dd7ae971ef923a38da769ba9fed614e4e6e08e"
+  }
+}
